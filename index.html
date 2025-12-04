@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-row">
+        <h2>Student Details</h2>
+        <div class="actions">
+            <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchTable()">
+            <select id="rowsPerPageSelect" onchange="changeRowsPerPage()">
+                <option value="5">5 rows</option>
+                <option value="10">10 rows</option>
+                <option value="15">15 rows</option>
+            </select>
+        </div>
+    </div>
+
+    <table id="studentTable">
+        <tr>
+            <th>No. <img src="assets/sort-alpha-down.svg" class="sort-icon" onclick="sortTable(0)"></th>
+            <th>Name <img src="assets/sort-alpha-down.svg" class="sort-icon" onclick="sortTable(1)" ></th>
+            <th>Age <img src="assets/sort-alpha-down.svg" class="sort-icon" onclick="sortTable(2)"></th>
+            <th>City <img src="assets/sort-alpha-down.svg" class="sort-icon" onclick="sortTable(3)"></th>
+        </tr>
+
+        <tr><td>1</td><td>Prapti</td><td>22</td><td>Ahmedabad</td></tr>
+        <tr><td>2</td><td>Dhwani</td><td>24</td><td>Mumbai</td></tr>
+        <tr><td>3</td><td>Krisha</td><td>21</td><td>Surat</td></tr>
+        <tr><td>4</td><td>Harsh</td><td>23</td><td>Vadodara</td></tr>
+        <tr><td>5</td><td>Neha</td><td>22</td><td>Rajkot</td></tr>
+        <tr><td>6</td><td>Aayush</td><td>20</td><td>Gandhinagar</td></tr>
+        <tr><td>7</td><td>Kajal</td><td>25</td><td>Bhavnagar</td></tr>
+        <tr><td>8</td><td>Rohan</td><td>23</td><td>Jaipur</td></tr>
+        <tr><td>9</td><td>Simran</td><td>22</td><td>Delhi</td></tr>
+        <tr><td>10</td><td>Mohit</td><td>24</td><td>Pune</td></tr>
+        <tr><td>11</td><td>Hetvi</td><td>24</td><td>Pune</td></tr>
+        <tr><td>12</td><td>Nishant</td><td>24</td><td>Pune</td></tr>
+        <tr><td>13</td><td>Dev</td><td>8</td><td>Pune</td></tr>
+        <tr><td>14</td><td>Pathik</td><td>34</td><td>Pune</td></tr>
+        <tr><td>15</td><td>Seema</td><td>40</td><td>Pune</td></tr>
+        <tr><td>16</td><td>Ankur</td><td>41</td><td>Pune</td></tr>
+        <tr><td>17</td><td>Mokshit</td><td>21</td><td>Pune</td></tr>
+        <tr><td>18</td><td>Divya</td><td>8</td><td>Pune</td></tr>
+        <tr><td>19</td><td>Niti</td><td>35</td><td>Pune</td></tr>
+        <tr><td>20</td><td>Zarnana</td><td>33</td><td>Pune</td></tr>
+    
+    </table>
+    <div id="pagination" class="pagination"></div>
+    <script src="app.js"></script>  
+</body>
+</html>
+

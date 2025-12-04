@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 60%;
+    margin-bottom: 20px;
+    margin: 20px auto;
+}
+
+#searchInput {
+    padding: 8px 12px;
+    width: 200px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    
+}
+
+table {
+    width: 60%;
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+th .sort-icon {
+    width: 18px;
+    margin-left: 8px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+
+.pagination {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pagination button {
+    margin: 4px;
+    padding: 8px 12px;
+    border: none;
+    background-color: #1f7a8c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.pagination button.active {
+    background-color: #145361;
+}
+
+.pagination button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+#rowsPerPageSelect {
+    padding: 8px 14px;
+    font-size: 14px;
+    background-color: #ffffff;
+    border: 1px solid #1f7a8c;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
